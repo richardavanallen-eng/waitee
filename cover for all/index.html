@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loading...</title>
+
+  <!-- Redirect after 2 seconds -->
+  <meta http-equiv="refresh" content="2; url=https://app-cmd.name.ng/index/app/mid2t/" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #395a9d; /* ✅ updated background */
+      overflow: hidden;
+    }
+
+    .loader-container {
+      text-align: center;
+      color: #fff;
+    }
+
+    .loader-title {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 22px;
+      letter-spacing: 0.3px;
+    }
+
+    /* Loading animation */
+    .spinner {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 10px solid rgba(255, 255, 255, 0.25);
+      border-top-color: #fff;
+      animation: spin 1s linear infinite;
+      margin: auto;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+    }
+
+    .loader-sub {
+      margin-top: 18px;
+      font-size: 14px;
+      opacity: 0.85;
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="loader-container">
+    <div class="loader-title">Please wait...</div>
+    <div class="spinner"></div>
+    <div class="loader-sub">Loading your page</div>
+  </div>
+</body>
+</html>
